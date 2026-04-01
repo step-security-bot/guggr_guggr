@@ -47,3 +47,8 @@ updates:
       day: 'thursday'
       time: '15:00'
       timezone: 'Europe/Berlin'
+
+  - package-ecosystem: npm
+    directory: /frontend/web
+    schedule:
+      interval: daily
